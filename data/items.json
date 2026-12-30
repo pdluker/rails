@@ -112,9 +112,9 @@
    "title": "Salt Lake City joins the transcontinental",
    "region": "US",
    "category": "Opening",
-   "storyFacts": "The Utah Central began operating between Salt Lake City and Ogden, connecting the Mormon capital to the transcontinental line.",
-   "hook": "Brigham Young organized it the same day the UP reached Ogden in March 1869.",
-   "source": "DCNRHS Railroad Historical Almanac (Manz), dcnrhs.org",
+   "storyFacts": "On January 10, 1870, Brigham Young drove the last spike of the Utah Central at Salt Lake City, linking the city to the transcontinental line at Ogden. Regular passenger service began on January 12.",
+   "hook": "The transcontinental line had missed Salt Lake City, so the city built its own connection.",
+   "source": "archive.org: http://archive.org/stream/utahcentralrailr00utahrich/utahcentralrailr00utahrich_djvu.txt",
    "confidence": "A",
    "ageRating": "ALL_AGES",
    "contentFlags": [],
@@ -122,12 +122,13 @@
    "displayName": "Salt Lake City joins the transcontinental",
    "riskClasses": [],
    "sources": [
-    "DCNRHS Railroad Historical Almanac (Manz), dcnrhs.org"
+    "archive.org: http://archive.org/stream/utahcentralrailr00utahrich/utahcentralrailr00utahrich_djvu.txt",
+    "utahrails.net: https://utahrails.net/utahrails/uc-rr-1869-1881.php"
    ],
-   "verification": "UNVERIFIED",
-   "pairingChecked": false,
-   "verifiedOn": null,
-   "precision": "MONTH",
+   "verification": "VERIFIED",
+   "pairingChecked": true,
+   "verifiedOn": "2026-12-30",
+   "precision": "DAY",
    "failureModes": [
     "B"
    ]
@@ -171,15 +172,15 @@
    "id": "RE0006",
    "type": "event",
    "month": 1,
-   "day": 16,
+   "day": 8,
    "year": 1863,
-   "anniversary": "Jan 16",
+   "anniversary": "Jan 8",
    "title": "Ground broken at Sacramento",
    "region": "US",
    "category": "Construction",
-   "storyFacts": "Construction began on the Central Pacific at Sacramento.",
-   "hook": "Six years and four months to Promontory, most of it spent on one mountain range.",
-   "source": "DCNRHS Railroad Historical Almanac (Manz), dcnrhs.org",
+   "storyFacts": "On January 8, 1863, Leland Stanford turned the first earth for the Central Pacific at Sacramento. The first rail was not laid until October 26, 1863.",
+   "hook": "Six years and four months to Promontory, and the first nine months passed before a single rail was down.",
+   "source": "celebratecalifornia.library.ca.gov: https://celebratecalifornia.library.ca.gov/january-8-1863-the-first-transcontinental-railroad-breaks-ground",
    "confidence": "A",
    "ageRating": "ALL_AGES",
    "contentFlags": [],
@@ -187,12 +188,13 @@
    "displayName": "Ground broken at Sacramento",
    "riskClasses": [],
    "sources": [
-    "DCNRHS Railroad Historical Almanac (Manz), dcnrhs.org"
+    "celebratecalifornia.library.ca.gov: https://celebratecalifornia.library.ca.gov/january-8-1863-the-first-transcontinental-railroad-breaks-ground",
+    "ohp.parks.ca.gov: https://ohp.parks.ca.gov/ListedResources/Detail/780"
    ],
-   "verification": "UNVERIFIED",
-   "pairingChecked": false,
-   "verifiedOn": null,
-   "precision": "MONTH",
+   "verification": "VERIFIED",
+   "pairingChecked": true,
+   "verifiedOn": "2026-12-30",
+   "precision": "DAY",
    "failureModes": [
     "B"
    ]
@@ -309,24 +311,23 @@
    "title": "Panama, rails joined in the dark",
    "region": "Latin America",
    "category": "Construction",
-   "storyFacts": "The 47-and-three-quarter-mile Panama Railroad was completed when its rails were joined on a dark, stormy night. One of the earliest train ran ocean to ocean the following morning.",
-   "hook": "One of the earliest interoceanic railway  -  and it beat the transcontinental by fourteen years.",
-   "source": "DCNRHS Railroad Historical Almanac (Manz), dcnrhs.org",
+   "storyFacts": "The last rail of the Panama Railroad was laid at midnight, in the rain, on January 27, 1855. The next day a locomotive ran from ocean to ocean. The line was a little over 47 miles long.",
+   "hook": "One short railroad joined two oceans, fourteen years before the rails met at Promontory.",
+   "source": "govinfo.gov: https://govinfo.gov/content/pkg/GOVPUB-CZ1-26a69188a1c2af00e75f4b584076ed94/pdf/GOVPUB-CZ1-26a69188a1c2af00e75f4b584076ed94.pdf",
    "confidence": "A",
    "ageRating": "ALL_AGES",
    "contentFlags": [],
    "scaleAnchor": null,
    "displayName": "Panama, rails joined in the dark",
-   "riskClasses": [
-    "first_claim"
-   ],
+   "riskClasses": [],
    "sources": [
-    "DCNRHS Railroad Historical Almanac (Manz), dcnrhs.org"
+    "govinfo.gov: https://govinfo.gov/content/pkg/GOVPUB-CZ1-26a69188a1c2af00e75f4b584076ed94/pdf/GOVPUB-CZ1-26a69188a1c2af00e75f4b584076ed94.pdf",
+    "public-library.uk: http://public-library.uk/dailyebook/History%20of%20the%20Panama%20railroad%20(1867).pdf"
    ],
-   "verification": "UNVERIFIED",
-   "pairingChecked": false,
-   "verifiedOn": null,
-   "precision": "MONTH",
+   "verification": "VERIFIED",
+   "pairingChecked": true,
+   "verifiedOn": "2026-12-30",
+   "precision": "DAY",
    "failureModes": [
     "A",
     "B"
@@ -439,9 +440,9 @@
    "title": "Washington can seize the railroads",
    "region": "US",
    "category": "Policy",
-   "storyFacts": "Congress passed the Railways and Telegraph Act, authorizing the federal government to take control of any railroad property deemed necessary for public safety. Seized property went into the US Military Railroad.",
-   "hook": "One of the earliest time Washington claimed the power to nationalize a railroad. It did so again in 1917.",
-   "source": "DCNRHS Railroad Historical Almanac (Manz), dcnrhs.org",
+   "storyFacts": "An act approved January 31, 1862 let the President take possession of railroad and telegraph lines when public safety required it, but only for as long as the rebellion lasted. On February 11, Daniel McCallum was named to run the US Military Railroads.",
+   "hook": "The power came with an expiry date written into the law.",
+   "source": "govinfo.gov: https://govinfo.gov/content/pkg/STATUTE-12/pdf/STATUTE-12-Pg334.pdf",
    "confidence": "A",
    "ageRating": "ALL_AGES",
    "contentFlags": [
@@ -449,15 +450,14 @@
    ],
    "scaleAnchor": null,
    "displayName": "Washington can seize the railroads",
-   "riskClasses": [
-    "first_claim"
-   ],
+   "riskClasses": [],
    "sources": [
-    "DCNRHS Railroad Historical Almanac (Manz), dcnrhs.org"
+    "govinfo.gov: https://govinfo.gov/content/pkg/STATUTE-12/pdf/STATUTE-12-Pg334.pdf",
+    "archives.gov: https://archives.gov/publications/prologue/2011/summer/usmrr.html"
    ],
-   "verification": "UNVERIFIED",
-   "pairingChecked": false,
-   "verifiedOn": null,
+   "verification": "VERIFIED",
+   "pairingChecked": true,
+   "verifiedOn": "2026-12-30",
    "precision": "DAY",
    "failureModes": [
     "A"
@@ -572,27 +572,27 @@
    "day": 5,
    "year": 1836,
    "anniversary": "Feb 5",
-   "title": "The patent behind 25,000 locomotives",
+   "title": "Campbell patents the eight-wheeler",
    "region": "US",
    "category": "Technology",
-   "storyFacts": "Henry R. Campbell, chief engineer of the Philadelphia, Germantown & Norristown, patented a locomotive with a swiveling truck  -  one of the earliest 4-4-0 arrangement.",
-   "hook": "More than 25,000 were eventually built in the US, the most numerous type in the country's history.",
-   "source": "DCNRHS Railroad Historical Almanac (Manz), dcnrhs.org",
+   "storyFacts": "On February 5, 1836, Henry R. Campbell, chief engineer of the Philadelphia, Germantown & Norristown, patented an eight-wheeled locomotive with four leading wheels and four driving wheels, the 4-4-0. The engine itself was finished in May 1837.",
+   "hook": "The patent came first and the locomotive more than a year later.",
+   "source": "thehopkinthomasproject.com: https://thehopkinthomasproject.com/TheHopkinThomasProject/TimeLine/IndustrialRevAmerica/SteamEngines/JohnWhite.htm",
    "confidence": "A",
    "ageRating": "ALL_AGES",
    "contentFlags": [],
    "scaleAnchor": null,
-   "displayName": "The patent behind 25,000 locomotives",
+   "displayName": "Campbell patents the eight-wheeler",
    "riskClasses": [
-    "first_claim",
     "attribution"
    ],
    "sources": [
-    "DCNRHS Railroad Historical Almanac (Manz), dcnrhs.org"
+    "thehopkinthomasproject.com: https://thehopkinthomasproject.com/TheHopkinThomasProject/TimeLine/IndustrialRevAmerica/SteamEngines/JohnWhite.htm",
+    "dcnrhs.org: https://dcnrhs.org/wp-content/uploads/2021/08/railroad-almanac.pdf"
    ],
-   "verification": "UNVERIFIED",
-   "pairingChecked": false,
-   "verifiedOn": null,
+   "verification": "VERIFIED",
+   "pairingChecked": true,
+   "verifiedOn": "2026-12-30",
    "precision": "DAY",
    "failureModes": [
     "A",
@@ -607,28 +607,29 @@
    "day": 6,
    "year": 1815,
    "anniversary": "Feb 6",
-   "title": "The first US railroad charter",
+   "title": "New Jersey charters a railroad, 1815",
    "region": "US",
    "category": "Policy",
-   "storyFacts": "New Jersey chartered a company to build a rail road from the Delaware near Trenton to the Raritan at New Brunswick, as proposed by John Stevens. It was the first railroad charter issued in the United States.",
-   "hook": "Nothing was built for years. The charter came first, the railroad much later.",
-   "source": "DCNRHS Railroad Historical Almanac (Manz), dcnrhs.org",
+   "storyFacts": "On February 6, 1815, New Jersey chartered a company to build a railroad from the Delaware near Trenton to the Raritan near New Brunswick, as John Stevens had urged. It is generally cited as the first railroad charter in the United States. The money was never raised and it was not built.",
+   "hook": "The paperwork for American railroading arrived before the railroad did.",
+   "source": "prrths.com: http://prrths.com/newprr_files/Hagley/PRR1815.pdf",
    "confidence": "A",
    "ageRating": "ALL_AGES",
    "contentFlags": [
     "war"
    ],
    "scaleAnchor": null,
-   "displayName": "The first US railroad charter",
+   "displayName": "New Jersey charters a railroad, 1815",
    "riskClasses": [
     "first_claim"
    ],
    "sources": [
-    "DCNRHS Railroad Historical Almanac (Manz), dcnrhs.org"
+    "prrths.com: http://prrths.com/newprr_files/Hagley/PRR1815.pdf",
+    "exhibits.libraries.rutgers.edu: https://exhibits.libraries.rutgers.edu/nj-railroads/father-american-railroads"
    ],
-   "verification": "UNVERIFIED",
-   "pairingChecked": false,
-   "verifiedOn": null,
+   "verification": "VERIFIED",
+   "pairingChecked": true,
+   "verifiedOn": "2026-12-30",
    "precision": "DAY",
    "failureModes": [
     "A",
@@ -674,9 +675,9 @@
    "title": "Lincoln leaves Springfield",
    "region": "US",
    "category": "People",
-   "storyFacts": "A special train left Springfield, Illinois carrying president-elect Abraham Lincoln and his family to Washington.",
-   "hook": "He told the crowd he did not know whether he would ever return. He returned in 1865, on a train.",
-   "source": "DCNRHS Railroad Historical Almanac (Manz), dcnrhs.org",
+   "storyFacts": "On February 11, 1861, a special train left Springfield, Illinois at about eight in the morning carrying president-elect Abraham Lincoln toward Washington. His son Robert rode with him; Mary Lincoln and the younger boys joined the train in Indianapolis.",
+   "hook": "He told the crowd he did not know when, or whether, he would return.",
+   "source": "nps.gov: https://nps.gov/liho/springfield-inaugural-journey.htm",
    "confidence": "A",
    "ageRating": "ALL_AGES",
    "contentFlags": [],
@@ -684,11 +685,12 @@
    "displayName": "Lincoln leaves Springfield",
    "riskClasses": [],
    "sources": [
-    "DCNRHS Railroad Historical Almanac (Manz), dcnrhs.org"
+    "nps.gov: https://nps.gov/liho/springfield-inaugural-journey.htm",
+    "smithsonianmag.com: https://smithsonianmag.com/history/lincolns-whistle-stop-trip-to-washington-161974"
    ],
-   "verification": "UNVERIFIED",
-   "pairingChecked": false,
-   "verifiedOn": null,
+   "verification": "VERIFIED",
+   "pairingChecked": true,
+   "verifiedOn": "2026-12-30",
    "precision": "DAY",
    "failureModes": []
   },
@@ -828,26 +830,27 @@
    "day": 22,
    "year": 1854,
    "anniversary": "Feb 22",
-   "title": "First to the Mississippi",
+   "title": "The rails reach the Mississippi",
    "region": "US",
    "category": "Milestone",
-   "storyFacts": "The Chicago & Rock Island entered Rock Island, Illinois  -  one of the earliest railroad to reach the Mississippi River from the east.",
-   "hook": "Two years later its bridge over that river would put Abraham Lincoln in a courtroom.",
-   "source": "DCNRHS Railroad Historical Almanac (Manz), dcnrhs.org",
+   "storyFacts": "On February 22, 1854, the Chicago & Rock Island reached Rock Island, Illinois, connecting Chicago with the Mississippi River by rail.",
+   "hook": "Two years later its bridge crossed the river, a steamboat hit it, and the lawyer defending the bridge company was Abraham Lincoln.",
+   "source": "collections.mnhs.org: https://collections.mnhs.org/MNHistoryMagazine/articles/34/v34i04p133-143.pdf",
    "confidence": "A",
    "ageRating": "ALL_AGES",
    "contentFlags": [],
    "scaleAnchor": null,
-   "displayName": "First to the Mississippi",
+   "displayName": "The rails reach the Mississippi",
    "riskClasses": [
     "first_claim"
    ],
    "sources": [
-    "DCNRHS Railroad Historical Almanac (Manz), dcnrhs.org"
+    "collections.mnhs.org: https://collections.mnhs.org/MNHistoryMagazine/articles/34/v34i04p133-143.pdf",
+    "lib.uiowa.edu: https://lib.uiowa.edu/scua/msc/tomsc800/msc782/fullcripcollection.html"
    ],
-   "verification": "UNVERIFIED",
-   "pairingChecked": false,
-   "verifiedOn": null,
+   "verification": "VERIFIED",
+   "pairingChecked": true,
+   "verifiedOn": "2026-12-30",
    "precision": "DAY",
    "failureModes": [
     "A"
@@ -963,9 +966,9 @@
    "title": "The Baltimore & Ohio is chartered",
    "region": "US",
    "category": "Policy",
-   "storyFacts": "An act of the Maryland legislature chartered the Baltimore & Ohio Railroad.",
-   "hook": "America's first common-carrier railroad begins as a piece of paper. Construction started July 4, 1828.",
-   "source": "DCNRHS Railroad Historical Almanac (Manz), dcnrhs.org",
+   "storyFacts": "On February 28, 1827, Maryland passed the act chartering the Baltimore & Ohio Railroad. The Library of Congress calls it the first US railway chartered for commercial transport of freight and passengers. Construction began July 4, 1828.",
+   "hook": "Baltimore wanted an answer to New York's Erie Canal, and it bet on rails.",
+   "source": "msa.maryland.gov: https://msa.maryland.gov/megafile/msa/speccol/sc2900/sc2908/000001/000216/html/am216--18.html",
    "confidence": "A",
    "ageRating": "ALL_AGES",
    "contentFlags": [],
@@ -975,11 +978,12 @@
     "first_claim"
    ],
    "sources": [
-    "DCNRHS Railroad Historical Almanac (Manz), dcnrhs.org"
+    "msa.maryland.gov: https://msa.maryland.gov/megafile/msa/speccol/sc2900/sc2908/000001/000216/html/am216--18.html",
+    "www.loc.gov: https://www.loc.gov/item/today-in-history/february-28/"
    ],
-   "verification": "UNVERIFIED",
-   "pairingChecked": false,
-   "verifiedOn": null,
+   "verification": "VERIFIED",
+   "pairingChecked": true,
+   "verifiedOn": "2026-12-30",
    "precision": "DAY",
    "failureModes": [
     "A",
@@ -1029,9 +1033,9 @@
    "title": "George Pullman is born",
    "region": "US",
    "category": "People",
-   "storyFacts": "Born in Brocton, Chautauqua County, New York.",
-   "hook": "His name became a byword for luxury travel, a company town, and one of the bitterest strikes in US history.",
-   "source": "DCNRHS Railroad Historical Almanac (Manz), dcnrhs.org",
+   "storyFacts": "George Mortimer Pullman was born March 3, 1831 in Brocton, New York.",
+   "hook": "His name became shorthand for the sleeping car, a company town, and the strike of 1894.",
+   "source": "nps.gov: https://nps.gov/people/george-m-pullman.htm",
    "confidence": "A",
    "ageRating": "ALL_AGES",
    "contentFlags": [],
@@ -1039,11 +1043,12 @@
    "displayName": "George Pullman is born",
    "riskClasses": [],
    "sources": [
-    "DCNRHS Railroad Historical Almanac (Manz), dcnrhs.org"
+    "nps.gov: https://nps.gov/people/george-m-pullman.htm",
+    "britannica.com: https://britannica.com/biography/George-M-Pullman"
    ],
-   "verification": "UNVERIFIED",
-   "pairingChecked": false,
-   "verifiedOn": null,
+   "verification": "VERIFIED",
+   "pairingChecked": true,
+   "verifiedOn": "2026-12-30",
    "precision": "DAY",
    "failureModes": []
   },
@@ -5969,9 +5974,9 @@
    "title": "Gotthard Base Tunnel",
    "region": "Europe",
    "category": "Tunnel",
-   "storyFacts": "57.1 km, twin single-track bores, up to 2,300 m of rock overhead, 28.2 million tonnes excavated, 17 years, CHF 12.2bn.",
-   "hook": "It is a base tunnel: rather than climb the Alps, it goes through their feet on an almost level grade, so freight no longer needs banking locomotives. Rock temperatures near 46C and the squeezing Tavetsch massif at Sedrun were the hard parts  -  ground that flows under pressure rather than holding a shape.",
-   "source": "Show research file; verify superlatives at script time",
+   "storyFacts": "Opened June 1, 2016. 57 km long, two single-track tubes, up to 2,300 m of rock overhead, 28.2 million tonnes excavated, 17 years to build. The longest railway tunnel in the world as of December 2026.",
+   "hook": "Instead of climbing the Alps it goes under them, almost level, with its highest point only about 550 m above sea level.",
+   "source": "newsd.admin.ch: https://newsd.admin.ch/newsd/message/attachments/39644.pdf",
    "confidence": "A",
    "ageRating": "ALL_AGES",
    "contentFlags": [],
@@ -5983,13 +5988,16 @@
     "comparisonValue": null
    },
    "displayName": "Gotthard Base Tunnel",
-   "riskClasses": [],
-   "sources": [
-    "Show research file; verify superlatives at script time"
+   "riskClasses": [
+    "superlative"
    ],
-   "verification": "UNVERIFIED",
-   "pairingChecked": false,
-   "verifiedOn": null,
+   "sources": [
+    "newsd.admin.ch: https://newsd.admin.ch/newsd/message/attachments/39644.pdf",
+    "britannica.com: https://britannica.com/topic/Gotthard-Base-Tunnel"
+   ],
+   "verification": "VERIFIED",
+   "pairingChecked": true,
+   "verifiedOn": "2026-12-30",
    "failureModes": []
   },
   {
@@ -6002,9 +6010,9 @@
    "title": "Seikan Tunnel",
    "region": "Asia",
    "category": "Undersea tunnel",
-   "storyFacts": "53.85 km, of which about 23 km lie under the Tsugaru Strait; roughly 240 m below sea level.",
-   "hook": "Driven through fractured volcanic seabed with major floods during construction. It was begun because ferries across the strait kept sinking in typhoons.",
-   "source": "Show research file; verify superlatives at script time",
+   "storyFacts": "Opened in March 1988. 53.85 km long, with 23.3 km under the Tsugaru Strait, reaching 240 m below sea level. It links Japan's islands of Honshu and Hokkaido.",
+   "hook": "The track runs about 100 m below the seabed, under a strait that is itself about 140 m deep.",
+   "source": "web-japan.org: https://web-japan.org/atlas/architecture/arc02.html",
    "confidence": "B",
    "ageRating": "ALL_AGES",
    "contentFlags": [],
@@ -6018,11 +6026,12 @@
    "displayName": "Seikan Tunnel",
    "riskClasses": [],
    "sources": [
-    "Show research file; verify superlatives at script time"
+    "web-japan.org: https://web-japan.org/atlas/architecture/arc02.html",
+    "jrtt.go.jp: https://jrtt.go.jp/project/asset/pdf/hokkaido/PamphletHokkaido_en.pdf"
    ],
-   "verification": "UNVERIFIED",
-   "pairingChecked": false,
-   "verifiedOn": null,
+   "verification": "VERIFIED",
+   "pairingChecked": true,
+   "verifiedOn": "2026-12-30",
    "failureModes": []
   },
   {
@@ -6212,27 +6221,28 @@
    "title": "Forth Bridge",
    "region": "Europe",
    "category": "Bridge",
-   "storyFacts": "2,467 m long; cantilever spans of 521 m; about 54,000 tonnes of steel and 6.5 million rivets.",
-   "hook": "Designed after the Tay Bridge collapse of 1879, and deliberately made to look unmistakably strong. Its cantilever principle was demonstrated to the public by three men sitting on chairs holding each other up.",
-   "source": "Show research file; verify superlatives at script time",
+   "storyFacts": "Opened March 4, 1890. About two and a half kilometres long, with two main spans of 521 m each, the longest in the world for 28 years. More than 50,000 tonnes of steel and 6.5 million rivets.",
+   "hook": "It was designed after the Tay Bridge collapse of 1879, under orders to be rigid and stiff.",
+   "source": "networkrail.co.uk: https://networkrail.co.uk/who-we-are/our-history/iconic-infrastructure/the-history-of-the-forth-bridge-fife",
    "confidence": "B",
    "ageRating": "ALL_AGES",
    "contentFlags": [],
    "scaleAnchor": {
-    "value": 2467.0,
+    "value": 521,
     "unit": "m",
-    "dimension": "height",
+    "dimension": "length",
     "comparison": null,
     "comparisonValue": null
    },
    "displayName": "Forth Bridge",
    "riskClasses": [],
    "sources": [
-    "Show research file; verify superlatives at script time"
+    "networkrail.co.uk: https://networkrail.co.uk/who-we-are/our-history/iconic-infrastructure/the-history-of-the-forth-bridge-fife",
+    "whc.unesco.org: https://whc.unesco.org/en/list/1485/"
    ],
-   "verification": "UNVERIFIED",
-   "pairingChecked": false,
-   "verifiedOn": null,
+   "verification": "VERIFIED",
+   "pairingChecked": true,
+   "verifiedOn": "2026-12-30",
    "failureModes": [
     "D"
    ]
@@ -6357,15 +6367,15 @@
    "title": "Tehachapi Loop",
    "region": "North America",
    "category": "Alignment",
-   "storyFacts": "A 1,170 m spiral that gains about 23 m; a long enough train passes over its own tail.",
-   "hook": "Chief engineer William Hood's answer to a grade problem: rather than fight the mountain, wind the track over itself. Still one of the busiest freight lines in the US.",
-   "source": "Show research file; verify superlatives at script time",
+   "storyFacts": "Completed in 1876 under William Hood of the Southern Pacific. A loop of track about 3,800 feet long and 1,210 feet across that lifts the line 77 feet.",
+   "hook": "A 4,000-foot train passes over its own rear cars, in the tunnel 77 feet below.",
+   "source": "asce.org: https://asce.org/about-civil-engineering/history-and-heritage/historic-landmarks/tehachapi-pass-railroad-line",
    "confidence": "B",
    "ageRating": "ALL_AGES",
    "contentFlags": [],
    "scaleAnchor": {
-    "value": 1170.0,
-    "unit": "m",
+    "value": 77,
+    "unit": "ft",
     "dimension": "height",
     "comparison": null,
     "comparisonValue": null
@@ -6373,11 +6383,12 @@
    "displayName": "Tehachapi Loop",
    "riskClasses": [],
    "sources": [
-    "Show research file; verify superlatives at script time"
+    "asce.org: https://asce.org/about-civil-engineering/history-and-heritage/historic-landmarks/tehachapi-pass-railroad-line",
+    "ohp.parks.ca.gov: https://ohp.parks.ca.gov/ListedResources/Detail/508"
    ],
-   "verification": "UNVERIFIED",
-   "pairingChecked": false,
-   "verifiedOn": null,
+   "verification": "VERIFIED",
+   "pairingChecked": true,
+   "verifiedOn": "2026-12-30",
    "failureModes": [
     "D"
    ]
@@ -6457,28 +6468,26 @@
    "title": "Mallard's speed record",
    "region": "Europe",
    "category": "Speed",
-   "storyFacts": "126 mph (about 203 km/h)  -  still the record for steam traction.",
-   "hook": "Nigel Gresley's streamlined A4 pacific, achieved on a slight descent at Stoke Bank. The record has stood for nearly ninety years.",
-   "source": "Show research file; verify superlatives at script time",
+   "storyFacts": "On July 3, 1938, Mallard, a Gresley A4, ran down Stoke Bank and set the steam speed record. The railway claimed 125 mph at the time. 126 mph was credited later, for about a second. A modern re-reading suggests 124.",
+   "hook": "The record still stands, but the argument is over about one mile per hour, read from marks on a paper roll.",
+   "source": "collection.sciencemuseum.org.uk: https://collection.sciencemuseum.org.uk/objects/co205732/london-north-easternrailway-steam-locomotive-mallard-4-6-2-a4-pacific-class-no-4468-steam-locomotive",
    "confidence": "B",
    "ageRating": "ALL_AGES",
    "contentFlags": [],
-   "scaleAnchor": {
-    "value": 203.0,
-    "unit": "km",
-    "dimension": "length",
-    "comparison": null,
-    "comparisonValue": null
-   },
+   "scaleAnchor": null,
    "displayName": "Mallard's speed record",
-   "riskClasses": [],
-   "sources": [
-    "Show research file; verify superlatives at script time"
+   "riskClasses": [
+    "superlative"
    ],
-   "verification": "UNVERIFIED",
-   "pairingChecked": false,
-   "verifiedOn": null,
-   "failureModes": []
+   "sources": [
+    "collection.sciencemuseum.org.uk: https://collection.sciencemuseum.org.uk/objects/co205732/london-north-easternrailway-steam-locomotive-mallard-4-6-2-a4-pacific-class-no-4468-steam-locomotive",
+    "guinnessworldrecords.com: https://guinnessworldrecords.com/world-records/62943-fastest-steam-locomotive"
+   ],
+   "verification": "VERIFIED",
+   "pairingChecked": true,
+   "verifiedOn": "2026-12-30",
+   "failureModes": [],
+   "figureDisputed": true
   },
   {
    "id": "FE0016",
@@ -6871,27 +6880,22 @@
    "title": "Spiral Tunnels, Kicking Horse Pass",
    "region": "North America",
    "category": "Alignment",
-   "storyFacts": "Two figure-eight tunnels that replaced the Big Hill, cutting the grade from 4.5 percent to 2.2 percent.",
-   "hook": "The original Big Hill was so steep that runaway spur tracks were built pointing uphill to catch trains that lost their brakes. The spirals were the permanent fix.",
-   "source": "Show research file; verify superlatives at script time",
+   "storyFacts": "Two spiral tunnels, finished in 1909, 891 m and 991 m long. They replaced the Big Hill of 1884 and cut the grade from 4.5 percent to 2.2 percent by making the line longer.",
+   "hook": "The old hill had safety spurs with switches always set for the spur. The main line opened only when a train proved it was under control.",
+   "source": "parks.canada.ca: https://parks.canada.ca/pn-np/bc/yoho/culture/kickinghorse/visit/spirale-spiral",
    "confidence": "B",
    "ageRating": "ALL_AGES",
    "contentFlags": [],
-   "scaleAnchor": {
-    "value": 4.5,
-    "unit": "percent",
-    "dimension": "height",
-    "comparison": null,
-    "comparisonValue": null
-   },
+   "scaleAnchor": null,
    "displayName": "Spiral Tunnels, Kicking Horse Pass",
    "riskClasses": [],
    "sources": [
-    "Show research file; verify superlatives at script time"
+    "parks.canada.ca: https://parks.canada.ca/pn-np/bc/yoho/culture/kickinghorse/visit/spirale-spiral",
+    "railways.library.ualberta.ca: https://railways.library.ualberta.ca/Chapters-14-1"
    ],
-   "verification": "UNVERIFIED",
-   "pairingChecked": false,
-   "verifiedOn": null,
+   "verification": "VERIFIED",
+   "pairingChecked": true,
+   "verifiedOn": "2026-12-30",
    "failureModes": []
   },
   {
